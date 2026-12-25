@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+
+    <script>
+        let gattiTotali = 44;
+        let gattiInFila = 6;
+
+        let file = Math.floor(gattiTotali / gattiInFila);
+        let gattiFuori = gattiTotali % gattiInFila;
+        let gattiMancanti = gattiInFila - gattiFuori;
+
+        document.write("Numero di file: " + file + "<br>");
+        document.write("Gatti mancanti per una nuova fila: " + gattiMancanti + "<br>");
+        document.write("Gatti rimasti fuori: " + gattiFuori);
+    </script>
+</body>
+</html>
